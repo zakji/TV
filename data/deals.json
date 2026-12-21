@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-20T11:09:59.093Z",
+ "generatedAt": "2026-12-21T11:11:44.397Z",
  "trigger": "schedule",
  "repo": "zakji/TV",
  "push": {
   "vapidPublicKey": null
  },
- "durationMs": 114541,
+ "durationMs": 118977,
  "models": {
   "G4": {
    "name": "LG OLED evo G4 83\"",
@@ -54,7 +54,7 @@
     "lowConfidence": false,
     "id": "96b9171c905b",
     "firstSeen": "2026-09-23T18:26:53.390Z",
-    "lastSeen": "2026-12-20T11:09:59.093Z",
+    "lastSeen": "2026-12-21T11:11:44.397Z",
     "prevPrice": 3266
    }
   },
@@ -73,14 +73,14 @@
     "lowConfidence": false,
     "id": "939274b188d0",
     "firstSeen": "2026-11-16T11:14:09.373Z",
-    "lastSeen": "2026-12-20T11:09:59.093Z",
+    "lastSeen": "2026-12-21T11:11:44.397Z",
     "prevPrice": 1999
    },
    "refurbished": {
     "model": "G5",
     "shop": "Media Markt Alkmaar",
     "title": "LG OLED evo AI G5 OLED83G55LW - Ultra HD 4K - OLED evo-tv - 83 inch - 2025",
-    "price": 2977,
+    "price": 2679.3,
     "oldPrice": null,
     "condition": "refurbished",
     "url": "https://www.mediamarkt.nl/nl/product/_lg-oled-evo-ai-oled83g55lw-2025-154831333.html",
@@ -90,27 +90,27 @@
     "lowConfidence": false,
     "id": "d67f1603e3fe",
     "firstSeen": "2026-11-28T11:11:40.287Z",
-    "lastSeen": "2026-12-20T11:09:59.093Z",
-    "prevPrice": 3399
+    "lastSeen": "2026-12-21T11:11:44.397Z",
+    "prevPrice": 2977
    }
   },
   "G6": {
    "new": {
     "model": "G6",
-    "shop": "MaxICT",
-    "title": "LG OLED83G67LW - 83” OLED EVO (2026)",
-    "price": 3738,
+    "shop": "TVSpecialisten",
+    "title": "LG OLED83G67LW (2026)",
+    "price": 3699,
     "oldPrice": null,
     "condition": "new",
-    "url": "https://maxict.nl/product/lg-oled83g67lw-83-oled-evo-2026",
+    "url": "https://www.tvspecialisten.nl/lg-oled83g67lw-2026",
     "inStock": null,
-    "source": "discovery:jsonld",
+    "source": "seed:microdata",
     "aggregator": false,
     "lowConfidence": false,
-    "id": "0fb1656e457e",
-    "firstSeen": "2026-11-07T11:10:56.531Z",
-    "lastSeen": "2026-12-20T11:09:59.093Z",
-    "prevPrice": 3748
+    "id": "951f38c6870d",
+    "firstSeen": "2026-09-23T18:26:53.390Z",
+    "lastSeen": "2026-12-21T11:11:44.397Z",
+    "prevPrice": 3749
    }
   }
  },
@@ -125,12 +125,12 @@
    "allTimeLow": 1999,
    "allTimeHigh": 3699,
    "changeVsPrev": 0,
-   "offerCount": 14
+   "offerCount": 15
   },
   "G6": {
-   "allTimeLow": 3738,
+   "allTimeLow": 3699,
    "allTimeHigh": 3998,
-   "changeVsPrev": -10,
+   "changeVsPrev": -39,
    "offerCount": 19
   }
  },
@@ -149,14 +149,14 @@
    "lowConfidence": false,
    "id": "939274b188d0",
    "firstSeen": "2026-11-16T11:14:09.373Z",
-   "lastSeen": "2026-12-20T11:09:59.093Z",
+   "lastSeen": "2026-12-21T11:11:44.397Z",
    "prevPrice": 1999
   },
   {
    "model": "G5",
    "shop": "Media Markt Alkmaar",
    "title": "LG OLED evo AI G5 OLED83G55LW - Ultra HD 4K - OLED evo-tv - 83 inch - 2025",
-   "price": 2977,
+   "price": 2679.3,
    "oldPrice": null,
    "condition": "refurbished",
    "url": "https://www.mediamarkt.nl/nl/product/_lg-oled-evo-ai-oled83g55lw-2025-154831333.html",
@@ -166,8 +166,8 @@
    "lowConfidence": false,
    "id": "d67f1603e3fe",
    "firstSeen": "2026-11-28T11:11:40.287Z",
-   "lastSeen": "2026-12-20T11:09:59.093Z",
-   "prevPrice": 3399
+   "lastSeen": "2026-12-21T11:11:44.397Z",
+   "prevPrice": 2977
   },
   {
    "model": "G4",
@@ -183,7 +183,7 @@
    "lowConfidence": false,
    "id": "96b9171c905b",
    "firstSeen": "2026-09-23T18:26:53.390Z",
-   "lastSeen": "2026-12-20T11:09:59.093Z",
+   "lastSeen": "2026-12-21T11:11:44.397Z",
    "prevPrice": 3266
   },
   {
@@ -200,7 +200,7 @@
    "lowConfidence": false,
    "id": "691d47b321d0",
    "firstSeen": "2026-10-27T11:18:27.740Z",
-   "lastSeen": "2026-12-20T11:09:59.093Z",
+   "lastSeen": "2026-12-21T11:11:44.397Z",
    "prevPrice": 3266
   },
   {
@@ -217,7 +217,7 @@
    "lowConfidence": false,
    "id": "ed65d8120c5c",
    "firstSeen": "2026-12-10T11:14:58.314Z",
-   "lastSeen": "2026-12-20T11:09:59.093Z",
+   "lastSeen": "2026-12-21T11:11:44.397Z",
    "prevPrice": null
   },
   {
@@ -234,7 +234,7 @@
    "lowConfidence": false,
    "id": "fdd6644f67d7",
    "firstSeen": "2026-09-23T18:26:53.390Z",
-   "lastSeen": "2026-12-20T11:09:59.093Z",
+   "lastSeen": "2026-12-21T11:11:44.397Z",
    "prevPrice": null
   },
   {
@@ -251,7 +251,7 @@
    "lowConfidence": false,
    "id": "3f32ff6e6f98",
    "firstSeen": "2026-11-21T11:11:25.121Z",
-   "lastSeen": "2026-12-20T11:09:59.093Z",
+   "lastSeen": "2026-12-21T11:11:44.397Z",
    "prevPrice": 3415
   },
   {
@@ -268,7 +268,7 @@
    "lowConfidence": false,
    "id": "8dbea990061b",
    "firstSeen": "2026-11-14T11:11:01.543Z",
-   "lastSeen": "2026-12-20T11:09:59.093Z",
+   "lastSeen": "2026-12-21T11:11:44.397Z",
    "prevPrice": null
   },
   {
@@ -285,7 +285,7 @@
    "lowConfidence": false,
    "id": "945b4b147595",
    "firstSeen": "2026-09-23T18:26:53.390Z",
-   "lastSeen": "2026-12-20T11:09:59.093Z",
+   "lastSeen": "2026-12-21T11:11:44.397Z",
    "prevPrice": 3477
   },
   {
@@ -302,59 +302,8 @@
    "lowConfidence": false,
    "id": "f94786363cbe",
    "firstSeen": "2026-09-23T18:26:53.390Z",
-   "lastSeen": "2026-12-20T11:09:59.093Z",
+   "lastSeen": "2026-12-21T11:11:44.397Z",
    "prevPrice": null
-  },
-  {
-   "model": "G5",
-   "shop": "Beste via Tvkompas",
-   "title": "LG 83",
-   "price": 3599,
-   "oldPrice": 4759,
-   "condition": "new",
-   "url": "https://tvkompas.nl/televisie/lg-83-inch-oled-evo-g55-4k-2025/",
-   "inStock": true,
-   "source": "discovery:microdata",
-   "aggregator": true,
-   "lowConfidence": false,
-   "id": "6a24f2be6145",
-   "firstSeen": "2026-12-17T11:11:09.693Z",
-   "lastSeen": "2026-12-20T11:09:59.093Z",
-   "prevPrice": null
-  },
-  {
-   "model": "G5",
-   "shop": "Beste via Koopvergelijker",
-   "title": "LG G5 OLED83G55LW - 83 inch - 4K OLED Evo Max - 2025",
-   "price": 3599,
-   "oldPrice": null,
-   "condition": "new",
-   "url": "https://www.koopvergelijker.nl/categorie/televisies",
-   "inStock": true,
-   "source": "discovery:jsonld",
-   "aggregator": true,
-   "lowConfidence": false,
-   "id": "c69b2c13b3a2",
-   "firstSeen": "2026-12-05T11:11:02.710Z",
-   "lastSeen": "2026-12-20T11:09:59.093Z",
-   "prevPrice": null
-  },
-  {
-   "model": "G5",
-   "shop": "Koopvergelijker",
-   "title": "LG G5 OLED83G55LW - 83 inch - 4K OLED Evo Max - 2025",
-   "price": 3599,
-   "oldPrice": null,
-   "condition": "new",
-   "url": "https://www.koopvergelijker.nl/product/lg-g5-oled83g55lw-83-inch-4k-oled-evo-max-2025",
-   "inStock": true,
-   "source": "discovery:jsonld",
-   "aggregator": true,
-   "lowConfidence": false,
-   "id": "00b28c323e47",
-   "firstSeen": "2026-09-23T18:26:53.390Z",
-   "lastSeen": "2026-12-20T11:09:59.093Z",
-   "prevPrice": 3499
   },
   {
    "model": "G5",
@@ -370,7 +319,7 @@
    "lowConfidence": false,
    "id": "9589ba37d85c",
    "firstSeen": "2026-12-16T11:11:36.025Z",
-   "lastSeen": "2026-12-20T11:09:59.093Z",
+   "lastSeen": "2026-12-21T11:11:44.397Z",
    "prevPrice": null
   },
   {
@@ -387,8 +336,76 @@
    "lowConfidence": false,
    "id": "490638186ae2",
    "firstSeen": "2026-09-23T18:33:14.843Z",
-   "lastSeen": "2026-12-20T11:09:59.093Z",
+   "lastSeen": "2026-12-21T11:11:44.397Z",
    "prevPrice": 3583.43
+  },
+  {
+   "model": "G5",
+   "shop": "Koopvergelijker",
+   "title": "LG G5 OLED83G55LW - 83 inch - 4K OLED Evo Max - 2025",
+   "price": 3599,
+   "oldPrice": null,
+   "condition": "new",
+   "url": "https://www.koopvergelijker.nl/product/lg-g5-oled83g55lw-83-inch-4k-oled-evo-max-2025",
+   "inStock": true,
+   "source": "discovery:jsonld",
+   "aggregator": true,
+   "lowConfidence": false,
+   "id": "00b28c323e47",
+   "firstSeen": "2026-09-23T18:26:53.390Z",
+   "lastSeen": "2026-12-21T11:11:44.397Z",
+   "prevPrice": 3499
+  },
+  {
+   "model": "G5",
+   "shop": "Beste via Koopvergelijker",
+   "title": "LG G5 OLED83G55LW - 83 inch - 4K OLED Evo Max - 2025",
+   "price": 3599,
+   "oldPrice": null,
+   "condition": "new",
+   "url": "https://www.koopvergelijker.nl/categorie/televisies",
+   "inStock": true,
+   "source": "discovery:jsonld",
+   "aggregator": true,
+   "lowConfidence": false,
+   "id": "c69b2c13b3a2",
+   "firstSeen": "2026-12-05T11:11:02.710Z",
+   "lastSeen": "2026-12-21T11:11:44.397Z",
+   "prevPrice": null
+  },
+  {
+   "model": "G5",
+   "shop": "Beste via Tvkompas",
+   "title": "LG 83",
+   "price": 3599,
+   "oldPrice": 4759,
+   "condition": "new",
+   "url": "https://tvkompas.nl/televisie/lg-83-inch-oled-evo-g55-4k-2025/",
+   "inStock": true,
+   "source": "discovery:microdata",
+   "aggregator": true,
+   "lowConfidence": false,
+   "id": "6a24f2be6145",
+   "firstSeen": "2026-12-17T11:11:09.693Z",
+   "lastSeen": "2026-12-21T11:11:44.397Z",
+   "prevPrice": null
+  },
+  {
+   "model": "G5",
+   "shop": "Elektro Centrum via Uwbestekoop",
+   "title": "LG OLED evo G5 83 inch 4K OLED (2025)",
+   "price": 3599,
+   "oldPrice": null,
+   "condition": "new",
+   "url": "https://uwbestekoop.nl/product/lg-oled-evo-g5-83-inch-4k-oled-2025/",
+   "inStock": true,
+   "source": "discovery:jsonld",
+   "aggregator": true,
+   "lowConfidence": false,
+   "id": "681ad0bea258",
+   "firstSeen": "2026-12-21T11:11:44.397Z",
+   "lastSeen": "2026-12-21T11:11:44.397Z",
+   "prevPrice": null
   },
   {
    "model": "G5",
@@ -404,8 +421,25 @@
    "lowConfidence": false,
    "id": "c6616ffa2711",
    "firstSeen": "2026-09-23T18:26:53.390Z",
-   "lastSeen": "2026-12-20T11:09:59.093Z",
+   "lastSeen": "2026-12-21T11:11:44.397Z",
    "prevPrice": null
+  },
+  {
+   "model": "G6",
+   "shop": "TVSpecialisten",
+   "title": "LG OLED83G67LW (2026)",
+   "price": 3699,
+   "oldPrice": null,
+   "condition": "new",
+   "url": "https://www.tvspecialisten.nl/lg-oled83g67lw-2026",
+   "inStock": null,
+   "source": "seed:microdata",
+   "aggregator": false,
+   "lowConfidence": false,
+   "id": "951f38c6870d",
+   "firstSeen": "2026-09-23T18:26:53.390Z",
+   "lastSeen": "2026-12-21T11:11:44.397Z",
+   "prevPrice": 3749
   },
   {
    "model": "G6",
@@ -421,7 +455,7 @@
    "lowConfidence": false,
    "id": "0fb1656e457e",
    "firstSeen": "2026-11-07T11:10:56.531Z",
-   "lastSeen": "2026-12-20T11:09:59.093Z",
+   "lastSeen": "2026-12-21T11:11:44.397Z",
    "prevPrice": 3748
   },
   {
@@ -438,7 +472,7 @@
    "lowConfidence": false,
    "id": "8f167db3aca7",
    "firstSeen": "2026-11-28T11:11:40.287Z",
-   "lastSeen": "2026-12-20T11:09:59.093Z",
+   "lastSeen": "2026-12-21T11:11:44.397Z",
    "prevPrice": 3748
   },
   {
@@ -455,42 +489,8 @@
    "lowConfidence": false,
    "id": "bcb78803208f",
    "firstSeen": "2026-10-27T11:18:27.740Z",
-   "lastSeen": "2026-12-20T11:09:59.093Z",
+   "lastSeen": "2026-12-21T11:11:44.397Z",
    "prevPrice": 3748
-  },
-  {
-   "model": "G6",
-   "shop": "TVSpecialisten",
-   "title": "LG OLED83G67LW (2026)",
-   "price": 3749,
-   "oldPrice": null,
-   "condition": "new",
-   "url": "https://www.tvspecialisten.nl/lg-oled83g67lw-2026",
-   "inStock": null,
-   "source": "seed:microdata",
-   "aggregator": false,
-   "lowConfidence": false,
-   "id": "951f38c6870d",
-   "firstSeen": "2026-09-23T18:26:53.390Z",
-   "lastSeen": "2026-12-20T11:09:59.093Z",
-   "prevPrice": 3778
-  },
-  {
-   "model": "G6",
-   "shop": "Smits Arnhem via Kieskeurig",
-   "title": "LG OLED83G67LW / OLED / 83 inch / 2026",
-   "price": 3799,
-   "oldPrice": null,
-   "condition": "new",
-   "url": "https://www.kieskeurig.nl/televisie/product/52195855-lg-oled83g67lw-oled-83-inch-2026",
-   "inStock": true,
-   "source": "discovery:jsonld",
-   "aggregator": true,
-   "lowConfidence": false,
-   "id": "84ed1666aaf8",
-   "firstSeen": "2026-12-16T11:11:36.025Z",
-   "lastSeen": "2026-12-20T11:09:59.093Z",
-   "prevPrice": 4999
   },
   {
    "model": "G6",
@@ -506,7 +506,7 @@
    "lowConfidence": false,
    "id": "0728db0faeb1",
    "firstSeen": "2026-11-01T11:11:13.774Z",
-   "lastSeen": "2026-12-20T11:09:59.093Z",
+   "lastSeen": "2026-12-21T11:11:44.397Z",
    "prevPrice": null
   },
   {
@@ -523,7 +523,7 @@
    "lowConfidence": false,
    "id": "84bff80efece",
    "firstSeen": "2026-09-23T18:26:53.390Z",
-   "lastSeen": "2026-12-20T11:09:59.093Z",
+   "lastSeen": "2026-12-21T11:11:44.397Z",
    "prevPrice": null
   },
   {
@@ -540,24 +540,7 @@
    "lowConfidence": false,
    "id": "25a8bba01906",
    "firstSeen": "2026-11-16T11:14:09.373Z",
-   "lastSeen": "2026-12-20T11:09:59.093Z",
-   "prevPrice": null
-  },
-  {
-   "model": "G6",
-   "shop": "Correct.nl (Productvraag)",
-   "title": "LG G6 OLED83G67LW - 83 inch - 4K OLED - 2026 - Smart TV",
-   "price": 4499,
-   "oldPrice": null,
-   "condition": "new",
-   "url": "https://productvraag.nl/api/go/3292427c-e172-4298-8ea9-b434128ba76f",
-   "inStock": true,
-   "source": "discovery:jsonld",
-   "aggregator": false,
-   "lowConfidence": false,
-   "id": "a4777bfea184",
-   "firstSeen": "2026-11-05T11:12:35.331Z",
-   "lastSeen": "2026-12-20T11:09:59.093Z",
+   "lastSeen": "2026-12-21T11:11:44.397Z",
    "prevPrice": null
   },
   {
@@ -574,92 +557,24 @@
    "lowConfidence": false,
    "id": "6f55f7eeed49",
    "firstSeen": "2026-12-14T11:15:36.795Z",
-   "lastSeen": "2026-12-20T11:09:59.093Z",
+   "lastSeen": "2026-12-21T11:11:44.397Z",
    "prevPrice": null
   },
   {
    "model": "G6",
-   "shop": "Allesonlinekopen",
-   "title": "Lg 83G67LW OLED evo televisie 83 inch zwart",
-   "price": 4999,
-   "oldPrice": null,
-   "condition": "new",
-   "url": "https://www.allesonlinekopen.nl/product/403973-lg-83g67lw-oled-evo-televisie-83-inch-zwart.html",
-   "inStock": null,
-   "source": "discovery:jsonld",
-   "aggregator": false,
-   "lowConfidence": false,
-   "id": "ea2f68e983a9",
-   "firstSeen": "2026-12-11T11:14:42.956Z",
-   "lastSeen": "2026-12-20T11:09:59.093Z",
-   "prevPrice": null
-  },
-  {
-   "model": "G6",
-   "shop": "Poulissen",
-   "title": "OLED83G67LW - Zwart",
-   "price": 4999,
-   "oldPrice": null,
-   "condition": "new",
-   "url": "https://www.poulissen.nl/products/oled83g67lw?variant=46760230748335",
-   "inStock": true,
-   "source": "discovery:jsonld",
-   "aggregator": false,
-   "lowConfidence": false,
-   "id": "4d10dac6d00b",
-   "firstSeen": "2026-09-23T18:51:38.554Z",
-   "lastSeen": "2026-12-20T11:09:59.093Z",
-   "prevPrice": 4399
-  },
-  {
-   "model": "G6",
-   "shop": "Kieskeurig",
-   "title": "LG OLED83G67LW / OLED / 83 inch / 2026",
-   "price": 4999,
-   "oldPrice": null,
-   "condition": "new",
-   "url": "https://www.kieskeurig.nl/televisie/product/52195855-lg-oled83g67lw-oled-83-inch-2026",
-   "inStock": true,
-   "source": "discovery:jsonld",
-   "aggregator": true,
-   "lowConfidence": false,
-   "id": "3c2ef362e628",
-   "firstSeen": "2026-12-16T11:11:36.025Z",
-   "lastSeen": "2026-12-20T11:09:59.093Z",
-   "prevPrice": null
-  },
-  {
-   "model": "G6",
-   "shop": "HelloTV",
-   "title": "LG OLED83G67LW - 83\" OLED EVO (2026)",
-   "price": 4999,
-   "oldPrice": null,
-   "condition": "new",
-   "url": "https://www.hellotv.nl/product/lg-oled83g67lw-83-oled-evo-2026",
-   "inStock": true,
-   "source": "discovery:jsonld",
-   "aggregator": false,
-   "lowConfidence": false,
-   "id": "682c3ab634c9",
-   "firstSeen": "2026-09-30T10:03:26.358Z",
-   "lastSeen": "2026-12-20T11:09:59.093Z",
-   "prevPrice": 4397
-  },
-  {
-   "model": "G6",
-   "shop": "Expert (Productvraag)",
+   "shop": "Correct.nl (Productvraag)",
    "title": "LG G6 OLED83G67LW - 83 inch - 4K OLED - 2026 - Smart TV",
-   "price": 4999,
+   "price": 4499,
    "oldPrice": null,
    "condition": "new",
-   "url": "https://productvraag.nl/api/go/63c38c3e-18c1-4ff6-89b9-871cf3df0a1a",
+   "url": "https://productvraag.nl/api/go/3292427c-e172-4298-8ea9-b434128ba76f",
    "inStock": true,
    "source": "discovery:jsonld",
    "aggregator": false,
    "lowConfidence": false,
-   "id": "401faf8b7dfb",
-   "firstSeen": "2026-12-16T11:11:36.025Z",
-   "lastSeen": "2026-12-20T11:09:59.093Z",
+   "id": "a4777bfea184",
+   "firstSeen": "2026-11-05T11:12:35.331Z",
+   "lastSeen": "2026-12-21T11:11:44.397Z",
    "prevPrice": null
   },
   {
@@ -676,8 +591,93 @@
    "lowConfidence": false,
    "id": "1a7a8f1d3456",
    "firstSeen": "2026-11-27T11:12:39.055Z",
-   "lastSeen": "2026-12-20T11:09:59.093Z",
+   "lastSeen": "2026-12-21T11:11:44.397Z",
    "prevPrice": 5499
+  },
+  {
+   "model": "G6",
+   "shop": "HelloTV",
+   "title": "LG OLED83G67LW - 83\" OLED EVO (2026)",
+   "price": 4999,
+   "oldPrice": null,
+   "condition": "new",
+   "url": "https://www.hellotv.nl/product/lg-oled83g67lw-83-oled-evo-2026",
+   "inStock": true,
+   "source": "discovery:jsonld",
+   "aggregator": false,
+   "lowConfidence": false,
+   "id": "682c3ab634c9",
+   "firstSeen": "2026-09-30T10:03:26.358Z",
+   "lastSeen": "2026-12-21T11:11:44.397Z",
+   "prevPrice": 4397
+  },
+  {
+   "model": "G6",
+   "shop": "Kieskeurig",
+   "title": "LG OLED83G67LW / OLED / 83 inch / 2026",
+   "price": 4999,
+   "oldPrice": null,
+   "condition": "new",
+   "url": "https://www.kieskeurig.nl/televisie/product/52195855-lg-oled83g67lw-oled-83-inch-2026",
+   "inStock": true,
+   "source": "discovery:jsonld",
+   "aggregator": true,
+   "lowConfidence": false,
+   "id": "3c2ef362e628",
+   "firstSeen": "2026-12-16T11:11:36.025Z",
+   "lastSeen": "2026-12-21T11:11:44.397Z",
+   "prevPrice": null
+  },
+  {
+   "model": "G6",
+   "shop": "Smits Arnhem via Kieskeurig",
+   "title": "LG OLED83G67LW / OLED / 83 inch / 2026",
+   "price": 4999,
+   "oldPrice": null,
+   "condition": "new",
+   "url": "https://www.kieskeurig.nl/televisie/product/52195855-lg-oled83g67lw-oled-83-inch-2026",
+   "inStock": true,
+   "source": "discovery:jsonld",
+   "aggregator": true,
+   "lowConfidence": false,
+   "id": "84ed1666aaf8",
+   "firstSeen": "2026-12-16T11:11:36.025Z",
+   "lastSeen": "2026-12-21T11:11:44.397Z",
+   "prevPrice": 3799
+  },
+  {
+   "model": "G6",
+   "shop": "Poulissen",
+   "title": "OLED83G67LW - Zwart",
+   "price": 4999,
+   "oldPrice": null,
+   "condition": "new",
+   "url": "https://www.poulissen.nl/products/oled83g67lw?variant=46760230748335",
+   "inStock": true,
+   "source": "discovery:jsonld",
+   "aggregator": false,
+   "lowConfidence": false,
+   "id": "4d10dac6d00b",
+   "firstSeen": "2026-09-23T18:51:38.554Z",
+   "lastSeen": "2026-12-21T11:11:44.397Z",
+   "prevPrice": 4399
+  },
+  {
+   "model": "G6",
+   "shop": "Allesonlinekopen",
+   "title": "Lg 83G67LW OLED evo televisie 83 inch zwart",
+   "price": 4999,
+   "oldPrice": null,
+   "condition": "new",
+   "url": "https://www.allesonlinekopen.nl/product/403973-lg-83g67lw-oled-evo-televisie-83-inch-zwart.html",
+   "inStock": null,
+   "source": "discovery:jsonld",
+   "aggregator": false,
+   "lowConfidence": false,
+   "id": "ea2f68e983a9",
+   "firstSeen": "2026-12-11T11:14:42.956Z",
+   "lastSeen": "2026-12-21T11:11:44.397Z",
+   "prevPrice": null
   },
   {
    "model": "G6",
@@ -693,7 +693,7 @@
    "lowConfidence": false,
    "id": "d1bcf9127923",
    "firstSeen": "2026-09-23T18:26:53.390Z",
-   "lastSeen": "2026-12-20T11:09:59.093Z",
+   "lastSeen": "2026-12-21T11:11:44.397Z",
    "prevPrice": 4399
   },
   {
@@ -710,8 +710,25 @@
    "lowConfidence": false,
    "id": "88711366bea6",
    "firstSeen": "2026-11-28T11:11:40.287Z",
-   "lastSeen": "2026-12-20T11:09:59.093Z",
+   "lastSeen": "2026-12-21T11:11:44.397Z",
    "prevPrice": 5499
+  },
+  {
+   "model": "G6",
+   "shop": "LG Electronics (Onlinehardwareshop)",
+   "title": "83 inch LG OLED evo AI G6 4K Smart TV 2026 - OLED83G68LW",
+   "price": 5000,
+   "oldPrice": null,
+   "condition": "new",
+   "url": "https://www.onlinehardwareshop.nl/product/19966-83-inch-lg-oled-evo-ai-g6-4k-smart-tv-2026-oled83g68lw",
+   "inStock": true,
+   "source": "discovery:jsonld",
+   "aggregator": false,
+   "lowConfidence": false,
+   "id": "4627b83e03b2",
+   "firstSeen": "2026-12-21T11:11:44.397Z",
+   "lastSeen": "2026-12-21T11:11:44.397Z",
+   "prevPrice": null
   },
   {
    "model": "G6",
@@ -727,7 +744,7 @@
    "lowConfidence": false,
    "id": "1af90c5c1ef0",
    "firstSeen": "2026-12-20T11:09:59.093Z",
-   "lastSeen": "2026-12-20T11:09:59.093Z",
+   "lastSeen": "2026-12-21T11:11:44.397Z",
    "prevPrice": null
   },
   {
@@ -738,13 +755,13 @@
    "oldPrice": null,
    "condition": "new",
    "url": "https://www.coolblue.nl/en/product/977589/lg-oled-evo-83-inches-g6-2026.html",
-   "inStock": false,
+   "inStock": true,
    "source": "discovery:jsonld",
    "aggregator": false,
    "lowConfidence": false,
    "id": "028e841dd0e0",
    "firstSeen": "2026-12-16T11:11:36.025Z",
-   "lastSeen": "2026-12-20T11:09:59.093Z",
+   "lastSeen": "2026-12-21T11:11:44.397Z",
    "prevPrice": 4999
   },
   {
@@ -761,7 +778,7 @@
    "lowConfidence": false,
    "id": "d5a09880878e",
    "firstSeen": "2026-11-05T11:12:35.331Z",
-   "lastSeen": "2026-12-20T11:09:59.093Z",
+   "lastSeen": "2026-12-21T11:11:44.397Z",
    "prevPrice": null
   },
   {
@@ -778,24 +795,7 @@
    "lowConfidence": false,
    "id": "26e8f1794ba3",
    "firstSeen": "2026-10-03T10:03:26.457Z",
-   "lastSeen": "2026-12-20T11:09:59.093Z",
-   "prevPrice": null
-  },
-  {
-   "model": "G5",
-   "shop": "Bigshopper",
-   "title": "LG OLED EVO 4K 83G55LW TV",
-   "price": 5999,
-   "oldPrice": null,
-   "condition": "new",
-   "url": "https://bigshopper.nl/product/lg-oled-evo-4k-83g55lw-tv-1707533775.htm",
-   "inStock": true,
-   "source": "discovery:jsonld",
-   "aggregator": true,
-   "lowConfidence": false,
-   "id": "6d4ca2166462",
-   "firstSeen": "2026-12-20T11:09:59.093Z",
-   "lastSeen": "2026-12-20T11:09:59.093Z",
+   "lastSeen": "2026-12-21T11:11:44.397Z",
    "prevPrice": null
   },
   {
@@ -812,7 +812,24 @@
    "lowConfidence": false,
    "id": "90081cac4597",
    "firstSeen": "2026-10-31T11:11:02.981Z",
-   "lastSeen": "2026-12-20T11:09:59.093Z",
+   "lastSeen": "2026-12-21T11:11:44.397Z",
+   "prevPrice": null
+  },
+  {
+   "model": "G5",
+   "shop": "Bigshopper",
+   "title": "LG OLED EVO 4K 83G55LW TV",
+   "price": 5999,
+   "oldPrice": null,
+   "condition": "new",
+   "url": "https://bigshopper.nl/product/lg-oled-evo-4k-83g55lw-tv-1707533775.htm",
+   "inStock": true,
+   "source": "discovery:jsonld",
+   "aggregator": true,
+   "lowConfidence": false,
+   "id": "6d4ca2166462",
+   "firstSeen": "2026-12-20T11:09:59.093Z",
+   "lastSeen": "2026-12-21T11:11:44.397Z",
    "prevPrice": null
   },
   {
@@ -829,7 +846,7 @@
    "lowConfidence": false,
    "id": "d02a307221a2",
    "firstSeen": "2026-11-28T11:11:40.287Z",
-   "lastSeen": "2026-12-20T11:09:59.093Z",
+   "lastSeen": "2026-12-21T11:11:44.397Z",
    "prevPrice": null
   }
  ],
@@ -838,9 +855,9 @@
    "name": "Web discovery",
    "kind": "discovery",
    "ok": true,
-   "found": 37,
-   "errors": 3,
-   "ms": 45965,
+   "found": 40,
+   "errors": 1,
+   "ms": 39783,
    "lastError": "blocked (403)"
   },
   {
@@ -849,7 +866,7 @@
    "ok": true,
    "found": 5,
    "errors": 0,
-   "ms": 106951,
+   "ms": 130160,
    "lastError": null
   },
   {
@@ -858,7 +875,7 @@
    "ok": true,
    "found": 5,
    "errors": 0,
-   "ms": 47779,
+   "ms": 35530,
    "lastError": null
   },
   {
@@ -867,7 +884,7 @@
    "ok": true,
    "found": 3,
    "errors": 0,
-   "ms": 48894,
+   "ms": 43370,
    "lastError": null
   },
   {
@@ -876,7 +893,7 @@
    "ok": true,
    "found": 2,
    "errors": 0,
-   "ms": 1670,
+   "ms": 1166,
    "lastError": null
   },
   {
@@ -885,7 +902,7 @@
    "ok": true,
    "found": 2,
    "errors": 0,
-   "ms": 1617,
+   "ms": 2787,
    "lastError": null
   },
   {
@@ -894,7 +911,7 @@
    "ok": true,
    "found": 2,
    "errors": 0,
-   "ms": 1592,
+   "ms": 2267,
    "lastError": null
   },
   {
@@ -903,7 +920,7 @@
    "ok": true,
    "found": 2,
    "errors": 0,
-   "ms": 1169,
+   "ms": 928,
    "lastError": null
   },
   {
@@ -912,7 +929,7 @@
    "ok": true,
    "found": 1,
    "errors": 0,
-   "ms": 2075,
+   "ms": 14910,
    "lastError": null
   },
   {
@@ -921,7 +938,7 @@
    "ok": true,
    "found": 1,
    "errors": 0,
-   "ms": 1292,
+   "ms": 1495,
    "lastError": null
   },
   {
@@ -930,7 +947,7 @@
    "ok": true,
    "found": 1,
    "errors": 0,
-   "ms": 1359,
+   "ms": 1108,
    "lastError": null
   },
   {
@@ -939,7 +956,7 @@
    "ok": true,
    "found": 0,
    "errors": 0,
-   "ms": 3102,
+   "ms": 10611,
    "lastError": null
   },
   {
@@ -948,7 +965,7 @@
    "ok": true,
    "found": 0,
    "errors": 0,
-   "ms": 3248,
+   "ms": 8696,
    "lastError": null
   },
   {
@@ -957,7 +974,7 @@
    "ok": true,
    "found": 0,
    "errors": 0,
-   "ms": 9997,
+   "ms": 9820,
    "lastError": null
   },
   {
@@ -966,7 +983,7 @@
    "ok": true,
    "found": 0,
    "errors": 0,
-   "ms": 2401,
+   "ms": 3806,
    "lastError": null
   },
   {
@@ -975,7 +992,7 @@
    "ok": true,
    "found": 0,
    "errors": 0,
-   "ms": 2455,
+   "ms": 3027,
    "lastError": null
   },
   {
@@ -984,7 +1001,7 @@
    "ok": true,
    "found": 0,
    "errors": 0,
-   "ms": 20366,
+   "ms": 11720,
    "lastError": null
   },
   {
@@ -993,7 +1010,7 @@
    "ok": true,
    "found": 0,
    "errors": 0,
-   "ms": 19611,
+   "ms": 21203,
    "lastError": null
   },
   {
@@ -1002,7 +1019,7 @@
    "ok": true,
    "found": 0,
    "errors": 0,
-   "ms": 22088,
+   "ms": 22128,
    "lastError": null
   },
   {
@@ -1011,7 +1028,7 @@
    "ok": true,
    "found": 0,
    "errors": 0,
-   "ms": 4259,
+   "ms": 4295,
    "lastError": null,
    "raw": 98
   }
