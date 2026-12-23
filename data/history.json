@@ -464,6 +464,11 @@
    "d": "2026-12-22",
    "new": 3158,
    "shop": "HelloTV"
+  },
+  {
+   "d": "2026-12-23",
+   "new": 3158,
+   "shop": "HelloTV"
   }
  ],
  "G5": [
@@ -1024,6 +1029,12 @@
    "new": 2599,
    "refurbished": 3414.62,
    "shop": "Hifiklubben"
+  },
+  {
+   "d": "2026-12-23",
+   "new": 2599,
+   "refurbished": 3414.62,
+   "shop": "Hifiklubben"
   }
  ],
  "G6": [
@@ -1479,6 +1490,11 @@
   },
   {
    "d": "2026-12-22",
+   "new": 3699,
+   "shop": "TVSpecialisten"
+  },
+  {
+   "d": "2026-12-23",
    "new": 3699,
    "shop": "TVSpecialisten"
   }
