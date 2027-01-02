@@ -514,6 +514,11 @@
    "d": "2027-01-01",
    "new": 3026,
    "shop": "HelloTV"
+  },
+  {
+   "d": "2027-01-02",
+   "new": 3026,
+   "shop": "HelloTV"
   }
  ],
  "G5": [
@@ -1134,6 +1139,12 @@
    "new": 2599,
    "refurbished": 2799,
    "shop": "Hifiklubben"
+  },
+  {
+   "d": "2027-01-02",
+   "new": 2599,
+   "refurbished": 2799,
+   "shop": "Hifiklubben"
   }
  ],
  "G6": [
@@ -1639,6 +1650,11 @@
   },
   {
    "d": "2027-01-01",
+   "new": 3698,
+   "shop": "Plasmavisie"
+  },
+  {
+   "d": "2027-01-02",
    "new": 3698,
    "shop": "Plasmavisie"
   }
